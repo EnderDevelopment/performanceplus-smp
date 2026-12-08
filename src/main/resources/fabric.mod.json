@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "smpqol",
+  "version": "1.0.0",
+  "name": "SMP QoL",
+  "description": "Quality-of-life utilities for SMP servers: welcome messages, ping and info commands.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.smpqol.SmpQolMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
